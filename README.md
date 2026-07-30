@@ -1,5 +1,7 @@
 ## Notice
 
+*** NOT FOR PRODUCTION USE ***
+
 The version of smartmontools hosted in this repository contains a proof of concept
 implementation for parsing the OCP Datacenter SAS-SATA Device Specification v1.5
 statistics and events. The code is provided for information only, and will eventually
